@@ -1,0 +1,83 @@
+        
+                 ____                          _______   __ 
+                / __ \                        / ____\ \ / /
+               | |  | |_ __   ___ _ __ __ _  | |  __ \ V / 
+               | |  | | '_ \ / _ \ '__/ _` | | | |_ | > <  
+               | |__| | |_) |  __/ | | (_| | | |__| |/ . \ 
+                \____/| .__/ \___|_|  \__,_|  \_____/_/ \_\
+                      | |                                  
+                      |_|                                  
+      
+                                presents
+      
+      
+       __  __           _   _______                   _       _       
+      |  \/  |         | | |__   __|                 | |     | |      
+      | \  / | ___   __| |    | | ___ _ __ ___  _ __ | | __ _| |_ ___ 
+      | |\/| |/ _ \ / _` |    | |/ _ \ '_ ` _ \| '_ \| |/ _` | __/ _ \
+      | |  | | (_) | (_| |    | |  __/ | | | | | |_) | | (_| | ||  __/
+      |_|  |_|\___/ \__,_|    |_|\___|_| |_| |_| .__/|_|\__,_|\__\___|
+                                               | |                    
+                                               |_|                    
+      
+      
+ 
+                                           
+ ____                  _     _   _         
+|    \ ___ ___ ___ ___|_|___| |_|_|___ ___ 
+|  |  | -_|_ -|  _|  _| | . |  _| | . |   |
+|____/|___|___|___|_| |_|  _|_| |_|___|_|_|
+                        |_|                
+...............................................................................
+
+Hey there, welcome to the mod creation template based on the Purple Haze theme
+from  Opera GX. This  template  includes the original keyboard sounds, browser
+sounds, and music from Opera GX, as well as light and dark wallpapers that are
+based on the original Purple Haze wallpapers but have added information at the
+bottom to set them apart. There is also an example of animated wallpaper.
+
+We've also included a simple web  modding  CSS that changes the text color and
+background  color on web pages in the opera.com domain. This will show you how
+to read colors from the browser and apply them to web pages. And lastly, we've
+included  basic shaders  that  demonstrate  how  to  use  animated and  static
+versions. Have fun creating your mods!
+                              
+ _____           _ _ _       
+|     |___ ___ _| |_| |_ ___ 
+|   --|  _| -_| . | |  _|_ -|
+|_____|_| |___|___|_|_| |___|
+...............................................................................
+
+Sunrider: Mask of Arcadius - Developed by Love in Space, published by Sekai Project
+This mod uses visual and audio assets from Sunrider: Mask of Arcadius
+                                                              
+ __    _                         
+|  |  |_|___ ___ ___ ___ ___ ___ 
+|  |__| |  _| -_|   |  _| -_|_ -|
+|_____|_|___|___|_|_|___|___|___|
+...............................................................................
+               
+Sunrider: Mask of Arcadius assets are used under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Opera GX Purple Haze assets are property of Opera Software - used for modding purposes
+                       
+ _____       _         
+|  |  |_ _ _| |___ ___ 
+|    -| | | . | . |_ -|
+|__|__|___|___|___|___|
+...............................................................................
+                       
+Love in Space team for creating Sunrider: Mask of Arcadius
+Opera Software for the Opera GX browser and Purple Haze theme
+Sekai Project for publishing and localization
+
+ _____ _       ___ ___ 
+|   __| |_ _ _|  _|  _|
+|__   |  _| | |  _|  _|
+|_____|_| |___|_| |_|  
+...............................................................................
+                       
+This is an unofficial fan mod and is not affiliated with Love in Space, Sekai Project, or Opera Software.
+No copyright infringement intended. All assets belong to their respective owners.
+
